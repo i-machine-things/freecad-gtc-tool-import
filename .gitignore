@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.FCBak
+# GTC packages and vendor data: never commit (vendor terms)
+samples/
+*.zip
+*.p21
